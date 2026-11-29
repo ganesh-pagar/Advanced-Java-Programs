@@ -19,7 +19,7 @@ public class Account_Operation
 			 System.out.println("Enter the amount to be deposit:");
 			 double  nu=scn.nextDouble();
 			 
-         System.out.println("Enter the account number:");
+         System.out.println("Enter  your account number :");
          int  number = scn.nextInt();
          
          System.out.println("Enter the amount to be withdraw:");
