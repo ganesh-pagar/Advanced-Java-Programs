@@ -29,7 +29,7 @@ public class BatchDemo {
 	        	ps.addBatch();
 	        }
 	        ps.executeBatch();
-	        System.out.println("success");
+	        System.out.println(" excutes success");
 	        
 		}
 	        catch (Exception e) {
