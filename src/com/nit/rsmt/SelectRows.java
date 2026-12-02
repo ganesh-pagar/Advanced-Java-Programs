@@ -20,7 +20,7 @@ public class SelectRows
     	   System.out.println(rs.getInt(1)+"\t"+rs.getString(2)+"\t\t"+rs.getDouble(3));
     	   
        }
-       System.out.println("------------------------------");
+       System.out.println("**********************");
        rs.close();
        stmt.close();
        con.close();

@@ -6,8 +6,8 @@ import java.util.Scanner;
 
 public class JdbcPro2 {
     private static final String URL = "jdbc:oracle:thin:@localhost:1521:orcl"; // change as needed
-    private static final String USER = "C##GANESH"; // your username
-    private static final String PASS = "MANAGER";         // your password
+    private static final String USER = "C##GANESH"; 
+    private static final String PASS = "MANAGER";         
 
     public static void main(String[] args) {
         try (Connection con = DriverManager.getConnection(URL, USER, PASS);

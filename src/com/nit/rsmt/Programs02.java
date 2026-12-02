@@ -7,10 +7,13 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 import java.util.Scanner;
 
-public class Programs02 {
-public static void main(String[] args) {
+public class Programs02
+{
+public static void main(String[] args) 
+{
 	Scanner sc=new Scanner(System.in);
-	try {
+	try
+	{
 		Class.forName("oracle.jdbc.driver.OracleDriver");
 		Connection con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:orcl",	"C##GANESH", "MANAGER");
 		con.setAutoCommit(false);
@@ -39,11 +42,13 @@ public static void main(String[] args) {
 		  int executeUpdate1 = pstmt.executeUpdate();
 		  int executeUpdate2 = pstmt1.executeUpdate();
 		  
-		    if(executeUpdate1>=1 && executeUpdate2>=1) {
+		    if(executeUpdate1>=1 && executeUpdate2>=1) 
+		    {
 		     	con.commit();
 		    	 System.out.println("Operations compeleted!!");
 		    }
-		    else {
+		    else 
+		    {
 		    	   con.rollback();
 		    	 System.out.println("Operations Not compeleted!!");
 		    }

@@ -10,7 +10,7 @@ public static void main(String[] args) throws ClassNotFoundException,SQLExceptio
 {
 	Class.forName("oracle.jdbc.driver.OracleDriver");
 	Connection con = DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:orcl","C##GANESH","MANAGER");
-	System.out.println("Connections Created ?");
+	System.out.println("Connections is  Created Succesfully?");
 	CallableStatement csmt = con.prepareCall("{");
 }
 }
