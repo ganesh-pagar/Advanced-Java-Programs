@@ -23,9 +23,9 @@ public class InsertingData {
 			case 1:System.out.println("U r Going 2 create table");
 			stmt.executeUpdate
 			("create table UserDetails(uName varchar2(20),pWord varchar2(10),fName varchar2(10),lName varchar2(10),mid varchar2(20),phno number(10))");
-			System.out.println("Table Created Successfully.....");
+			System.out.println("Table Created");
 			break;
-			case 2:System.out.println("We r going 2 insert record");
+			case 2:System.out.println("We are going 2 insert record");
 			System.out.println("Enter userName");
 			String uName=sc.nextLine();
 			System.out.println("Enter Password");
@@ -56,7 +56,7 @@ public class InsertingData {
 			System.out.println("login Successfull\nWelcome user:"+rs.getString("uName"));	
 			}
 			else {
-				System.out.println("Login Failed.....");
+				System.out.println("failed  to login");
 			}
 			}
 					
