@@ -6,10 +6,13 @@ import java.sql.ResultSet;
 import java.sql.Statement;
 import java.util.Scanner;
 
-public class InsertingData {
+public class InsertingData
+{
 
-	public static void main(String[] args) {
-		try {
+	public static void main(String[] args) 
+	{
+		try
+		{
 			Class.forName("oracle.jdbc.driver.OracleDriver");
 			Connection con = DriverManager.getConnection
 			("jdbc:oracle:thin:@localhost:1521:orcl", "C##GANESH", "MANAGER");
@@ -55,13 +58,15 @@ public class InsertingData {
 			{
 			System.out.println("login Successfull\nWelcome user:"+rs.getString("uName"));	
 			}
-			else {
-				System.out.println("failed  to login");
+			else 
+			{
+				System.out.println("login to failed");
 			}
 			}
 					
 		}
-		catch (Exception e) {
+		catch (Exception e) 
+		{
 			e.printStackTrace();
 		}
 
