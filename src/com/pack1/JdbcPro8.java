@@ -9,7 +9,7 @@ public class JdbcPro8 {
 		
 		//1. Loading DB driver
 		Class.forName("oracle.jdbc.driver.OracleDriver");
-		System.out.println("Driver is loaded");
+		System.out.println("Driver is loaded succesfully ");
 		
 		//2. Establishing connection
 		Connection con = DriverManager.getConnection(
