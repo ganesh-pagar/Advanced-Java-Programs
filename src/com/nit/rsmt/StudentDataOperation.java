@@ -27,7 +27,7 @@ public class StudentDataOperation
 		  boolean added = StudentDataFunctionality.insertData(s);
 		  if (added)
 		  {
-			  System.out.println("Data into added Data base ");
+			  System.out.println("database added the data ");
 			  System.out.println(s);
 			  
 		  }
