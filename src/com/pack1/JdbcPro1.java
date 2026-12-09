@@ -13,7 +13,7 @@ public class JdbcPro1{
             Connection con = DriverManager.getConnection(DBURL, USNAME, PWD);
             System.out.println("Connection Created Successfully");
             con.close();
-            System.out.println("Connection Closed");     }
+            System.out.println("DB Connection Closed");     }
         catch(Exception e) {
             e.printStackTrace();}}
     public static void main(String[] args) {
