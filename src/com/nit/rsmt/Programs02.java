@@ -22,7 +22,7 @@ public static void main(String[] args)
 		PreparedStatement pstmt=con.prepareStatement(updateQueryForName);
 		System.out.println("Enter the name to be update");
 		String name=sc.next();
-		System.out.println("Enter the id for which you want to update");
+		System.out.println("which id you want to updated ");
 		int id=sc.nextInt();
 		
 		pstmt.setString(1, name);

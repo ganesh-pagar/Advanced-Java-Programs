@@ -26,8 +26,9 @@ public class InsertEmployees {
 
             int result = ps.executeUpdate();
 
-            if (result > 0) {
-                System.out.println("Employee data is  created ");
+            if (result > 0) 
+            {
+              System.out.println("Employee data is  created ");
             }
 
             ps.close();

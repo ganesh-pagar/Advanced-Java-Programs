@@ -17,7 +17,7 @@ public class StudentDataFunctionality {
             psmt.setString(3, s.getAddress());
             psmt.setString(4, s.getAdharno());
 
-            int rows = psmt.executeUpdate();  // Execute insert
+            int rows = psmt.executeUpdate(); 
             if (rows > 0) {
                 flag = true;
             }
