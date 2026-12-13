@@ -29,7 +29,6 @@ public class Jdbc_Pro10
 		  
 		  while (jrs.next())
 		  {
-			//  System.out.println(jrs.getString(1)+" "+jrs.getString(1)+" "+jrs.getString(1)+" "+jrs.getString(1)+" "+jrs.getString(1));
 			  System.out.println(jrs.getInt(1)+" "+jrs.getString(2)+" "+jrs.getString(3)+" "+jrs.getInt(4)+" "+jrs.getString(5));
 			   
 		  }		

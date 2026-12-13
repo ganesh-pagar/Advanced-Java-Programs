@@ -1,8 +1,6 @@
 package com.pack1;
-import java.beans.Statement;
 import java.sql.Connection;
 import java.sql.DriverManager;
-import java.sql.ResultSet;
 
 class  Test1
 {

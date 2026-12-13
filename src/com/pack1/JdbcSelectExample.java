@@ -6,8 +6,10 @@ import java.sql.DriverManager;
 import java.sql.ResultSet;
 import java.sql.Statement;
 
-public class JdbcSelectExample {
-    public static void main(String[] args) {
+public class JdbcSelectExample 
+{
+    public static void main(String[] args)
+    {
 
         try 
         {
