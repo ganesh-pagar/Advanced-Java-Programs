@@ -38,7 +38,7 @@ public class JdbcPro8 {
 
 		
 		stmt.execute(courseTableQuery);
-		System.out.println("Course5 table is created");
+		System.out.println("Course five  table is created");
 		
 		stmt.execute(studentTableQuery);
 		System.out.println("Student5 table is created");
