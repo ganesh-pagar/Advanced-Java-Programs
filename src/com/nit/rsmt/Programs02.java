@@ -45,12 +45,12 @@ public static void main(String[] args)
 		    if(executeUpdate1>=1 && executeUpdate2>=1) 
 		    {
 		     	con.commit();
-		    	 System.out.println("Operations compeleted!!");
+		    	 System.out.println("compeleted!!");
 		    }
 		    else 
 		    {
 		    	   con.rollback();
-		    	 System.out.println("Operations Not compeleted!!");
+		    	 System.out.println("Not compeleted!!");
 		    }
 		
 		
